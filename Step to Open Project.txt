@@ -1,0 +1,8 @@
+Step1:
+pnpm install
+Step2:
+pnpm approve-builds
+Step3 (Terminal 1):
+pnpm --filter qga-portfolio-backend run local
+Step3 (Terminal 2):
+pnpm --filter qga-portfolio-frontend run dev
